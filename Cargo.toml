@@ -1,0 +1,13 @@
+[package]
+name = "public-activity"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Bindles"]
+description = "Activity feed records shaped like the public_activity gem: owner, recipient, trackable and parameters."
+repository = "https://github.com/Bindles/public-activity"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/public-activity"
+readme = "README.md"
+keywords = ["rustports", "rust", "rails"]
+categories = ["development-tools"]
