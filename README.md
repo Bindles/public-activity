@@ -25,8 +25,6 @@ Not on crates.io yet. Use a git dependency:
 public-activity = { git = "https://github.com/Bindles/public-activity" }
 ```
 
-Not on crates.io yet. Use a path dependency:
-
 Zero dependencies.
 
 ## Quick start
